@@ -11,6 +11,7 @@ This is *not a directory* but a moderately-opinionated, potentially one-time lis
 * * [Kanseki Repository](http://www.kanripo.org/): downloadable, CC-licensed collection of premodern Chinese texts. Corpus is also [available for download on GitHub](https://github.com/kanripo).
 * [Scripta Sinica - 漢籍全文資料庫 ](http://hanchi.ihp.sinica.edu.tw/ihp/hanji.htm): 1,349 new titles and 754,200,198 characters of materials pertaining to the traditional Chinese classics
 * [The Bookshelf](https://new.shuge.org/): images + text for rare and ancient books.
+* [Yikonglu - 一孔录](https://yikonglu.com/): chapter-by-chapter texts of the Analects, Mencius, Great Learning, Doctrine of the Mean, Daodejing, Zhouyi and Three Character Classic, each chapter paired with page scans of the base edition (e.g. Zhu Xi's commentary, Sibu beiyao edition) and commentary quotations with page numbers. CC BY 4.0 open data with Zenodo DOIs; also on [Hugging Face](https://huggingface.co/yikonglu).
 
 ## French
 * [Epistemological Letters](https://curate.nd.edu/catalog?f[library_collections_pathnames_hierarchy_with_titles_sim][]=Epistemological+Letters|und%3Aks65h992w12): correspondence in English, German, and French about the field of physics between November 1973 and October 1984.
